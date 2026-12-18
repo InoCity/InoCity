@@ -1,20 +1,20 @@
+
 <div align="center">
 
-# ✦ InoCity
+# InoCity
 
-Script Developer & Linux Enthusiast
+**Aspiring Python Developer**
 
-*Optimize. Break. Fix. Repeat.*
+*Learning. Building. Improving.*
 
-### Stack
+### About me
 
-`Android` `Linux` `Bash` `ADB` `su`
+Python Developer · Beginner Programmer · Tech Enthusiast
 
 ### Connect
 
-[![Telegram](https://img.shields.io/badge/Telegram-InoCity-888?style=flat-square&logo=telegram&logoColor=white)](https://telegram.me/InoCity)
-[![Discord](https://img.shields.io/badge/Discord-inocity-888?style=flat-square&logo=discord&logoColor=white)](https://github.com/InoCity/InoCity/blob/main/rickroll-rick.gif)
+[Telegram](https://telegram.me/InoCity) · [Discord](https://github.com/InoCity/InoCity/blob/main/rickroll-rick.gif)
 
-<sub>Made with ☕ by InoCity</sub>
+<sub>© 2026 InoCity</sub>
 
 </div>
