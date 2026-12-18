@@ -13,7 +13,7 @@ Python Developer · Beginner Programmer · Tech Enthusiast
 
 ### Connect
 
-[Telegram](https://telegram.me/InoCity) · [Discord](https://github.com/InoCity/InoCity/blob/main/rickroll-rick.gif)
+[Telegram](https://telegram.me/InoCity) · [Discord](https://raw.githubusercontent.com/InoCity/InoCity/main/rickroll-rick.gif)
 
 <sub>© 2026 InoCity</sub>
 
